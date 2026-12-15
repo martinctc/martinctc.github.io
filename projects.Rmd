@@ -21,6 +21,23 @@ real-world need of mine.
 
 ---
 
+### Arbor
+
+<p class="pf-back"><a href="portfolio.html">&uarr; All projects</a></p>
+
+_A visual JSON editor for Windows._
+
+<a href="https://martinctc.github.io/arbor/" target="_blank" rel="noopener">
+<img class="pf-shot" src="images/arbor.png" alt="Arbor screenshot" width="1720" height="1221" loading="lazy" />
+</a>
+
+I built [Arbor](https://martinctc.github.io/arbor/) because I wanted to work with a JSON file as a mind map. I can drag a branch to reorganise it, switch to a table to compare records, or browse them as cards. When I want to see exactly what changed, I can switch back to the JSON.
+
+- Project page: <https://martinctc.github.io/arbor/>
+- Source code: <https://github.com/martinctc/arbor>
+
+---
+
 ### Track Tag Manager
 
 <p class="pf-back"><a href="portfolio.html">&uarr; All projects</a></p>
